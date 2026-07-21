@@ -1,0 +1,15 @@
+*{
+margin:0;
+padding:20px;
+text-align: center;
+}
+
+header h1{
+font-size:25px;
+color: blue;
+border:2px solid black;
+}
+
+header p{
+font-size: 20px;
+}
