@@ -13,3 +13,7 @@ border:2px solid black;
 header p{
 font-size: 20px;
 }
+
+header .lorem-text{
+ color: brown;
+}
